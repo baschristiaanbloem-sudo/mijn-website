@@ -1,8 +1,9 @@
 import { en } from "@/lib/i18n/en";
+import { ja } from "@/lib/i18n/ja";
 import { nl } from "@/lib/i18n/nl";
 import type { Locale, Messages } from "@/lib/i18n/types";
 
-export const messages: Record<Locale, Messages> = { nl, en };
+export const messages: Record<Locale, Messages> = { nl, en, ja };
 
 export function getMessages(locale: Locale): Messages {
   return messages[locale];

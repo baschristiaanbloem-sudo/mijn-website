@@ -66,7 +66,8 @@ export function SiteFooter() {
             <p className="font-heading text-base font-semibold uppercase tracking-wide">{t.footer.emergency}</p>
             <p className="mt-4 text-sm text-white/75">{t.footer.emergency112}</p>
             <p className="mt-2 text-sm text-white/75">
-              {t.footer.emergencyPost}{" "}
+              {/* Zero-width spaces let the slash-separated list wrap on narrow columns. */}
+              {t.footer.emergencyPost.replaceAll("/", "/\u200B")}{" "}
               <a href={outOfHoursPhoneHref} className="whitespace-nowrap font-medium text-white hover:underline">
                 {outOfHoursPhone}
               </a>

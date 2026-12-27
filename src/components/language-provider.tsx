@@ -30,19 +30,26 @@ const LanguageContext = createContext<LanguageContextValue | null>(null);
 const pageTitles: Record<string, keyof Messages["meta"]> = {
   "/": "home",
   "/en": "home",
+  "/ja": "home",
   "/contact": "contact",
   "/en/contact": "contact",
+  "/ja/contact": "contact",
   "/praktijk": "praktijk",
   "/en/practice": "praktijk",
+  "/ja/practice": "praktijk",
   "/team": "team",
   "/en/team": "team",
+  "/ja/team": "team",
   "/nieuw-in-amstelveen": "nieuwInAmstelveen",
   "/en/new-to-amstelveen": "nieuwInAmstelveen",
+  "/ja/new-to-amstelveen": "nieuwInAmstelveen",
   "/en/gp-amstelveen": "gpAmstelveen",
   "/handige-links": "usefulLinks",
   "/en/useful-links": "usefulLinks",
+  "/ja/useful-links": "usefulLinks",
   "/inschrijving": "inschrijving",
   "/en/register": "inschrijving",
+  "/ja/register": "inschrijving",
 };
 
 export function LanguageProvider({ children }: { children: ReactNode }) {

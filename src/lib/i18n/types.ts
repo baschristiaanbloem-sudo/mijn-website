@@ -1,4 +1,4 @@
-export type Locale = "nl" | "en";
+export type Locale = "nl" | "en" | "ja";
 
 export type ValueKey = "attention" | "family" | "fast" | "accessible";
 
@@ -30,6 +30,7 @@ export type Messages = {
     disclaimer: string;
     switchToNl: string;
     switchToEn: string;
+    switchToJa: string;
   };
   nav: {
     team: string;

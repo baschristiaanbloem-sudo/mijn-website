@@ -42,7 +42,7 @@ export function HomePage() {
 
             <div className="mt-5 text-center text-sm leading-relaxed text-balance text-muted-foreground md:text-base">
               {t.home.heroText.map((paragraph, index) => {
-                const isQuestion = paragraph.endsWith("?");
+                const isQuestion = /[?？]$/.test(paragraph);
                 const className = [
                   index > 0 ? (isQuestion ? "mt-5" : "mt-2") : undefined,
                   isQuestion ? "font-semibold text-foreground" : undefined,

@@ -33,12 +33,32 @@ export const enPaths: Record<AppRoute, string> = {
   inschrijving: "/en/register",
 };
 
+export const jaPaths: Record<AppRoute, string> = {
+  home: "/ja",
+  praktijk: "/ja/practice",
+  team: "/ja/team",
+  nieuwInAmstelveen: "/ja/new-to-amstelveen",
+  /** EN-only landing; JA counterpart is the home page. */
+  gpAmstelveen: "/ja",
+  usefulLinks: "/ja/useful-links",
+  contact: "/ja/contact",
+  inschrijving: "/ja/register",
+};
+
+const localePaths: Record<Locale, Record<AppRoute, string>> = {
+  nl: nlPaths,
+  en: enPaths,
+  ja: jaPaths,
+};
+
 export function pathsForLocale(locale: Locale): Record<AppRoute, string> {
-  return locale === "en" ? enPaths : nlPaths;
+  return localePaths[locale];
 }
 
 export function localeFromPathname(pathname: string): Locale {
-  return pathname === "/en" || pathname.startsWith("/en/") ? "en" : "nl";
+  if (pathname === "/en" || pathname.startsWith("/en/")) return "en";
+  if (pathname === "/ja" || pathname.startsWith("/ja/")) return "ja";
+  return "nl";
 }
 
 export function routeFromPathname(pathname: string): AppRoute {
@@ -46,6 +66,7 @@ export function routeFromPathname(pathname: string): AppRoute {
 
   const entries = [
     ...Object.entries(enPaths),
+    ...Object.entries(jaPaths),
     ...Object.entries(nlPaths),
   ] as [AppRoute, string][];
 
@@ -63,6 +84,7 @@ export function languageAlternates(route: AppRoute) {
     languages: {
       nl: nlPaths[route],
       en: enPaths[route],
+      ja: jaPaths[route],
       "x-default": nlPaths[route],
     },
   };

@@ -26,13 +26,23 @@ function GbFlag() {
   );
 }
 
+function JpFlag() {
+  return (
+    <svg viewBox="0 0 20 14" className="h-3.5 w-5 rounded-sm border border-border" aria-hidden="true">
+      <rect width="20" height="14" fill="#FFFFFF" />
+      <circle cx="10" cy="7" r="4.2" fill="#BC002D" />
+    </svg>
+  );
+}
+
 const languages: {
   locale: Locale;
-  labelKey: "switchToNl" | "switchToEn";
+  labelKey: "switchToNl" | "switchToEn" | "switchToJa";
   Flag: () => ReactNode;
 }[] = [
   { locale: "nl", labelKey: "switchToNl", Flag: NlFlag },
   { locale: "en", labelKey: "switchToEn", Flag: GbFlag },
+  { locale: "ja", labelKey: "switchToJa", Flag: JpFlag },
 ];
 
 export function LanguageSwitcher() {

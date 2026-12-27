@@ -20,7 +20,7 @@ function formatRichText(text: string): ReactNode[] {
 }
 
 export function NieuwInAmstelveenSection() {
-  const { t, paths } = useLanguage();
+  const { t, paths, locale } = useLanguage();
   const page = t.nieuwInAmstelveen;
 
   return (
@@ -63,7 +63,7 @@ export function NieuwInAmstelveenSection() {
           >
             {page.moreInfoLinkLabel}
           </a>
-          .
+          {locale === "ja" ? null : "."}
         </p>
       </div>
     </section>

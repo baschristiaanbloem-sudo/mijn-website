@@ -58,6 +58,7 @@ export const en: Messages = {
     disclaimer: "Disclaimer",
     switchToNl: "Dutch",
     switchToEn: "English",
+    switchToJa: "Japanese",
   },
   nav: {
     team: "Our team",

@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import { Poppins } from "next/font/google";
 import { PracticeJsonLd } from "@/components/practice-json-ld";
 import { Providers } from "@/components/providers";
+import { localeFromPathname } from "@/lib/routes";
 import { practiceDescription, practiceName, siteUrl } from "@/lib/site";
 import "./globals.css";
 
@@ -44,7 +45,7 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   const pathname = (await headers()).get("x-pathname") ?? "";
-  const lang = pathname === "/en" || pathname.startsWith("/en/") ? "en" : "nl";
+  const lang = localeFromPathname(pathname);
 
   return (
     <html

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { enPaths, nlPaths, type AppRoute } from "@/lib/routes";
+import { enPaths, jaPaths, nlPaths, type AppRoute } from "@/lib/routes";
 import { siteUrl } from "@/lib/site";
 
 const routePriority: Record<AppRoute, { changeFrequency: NonNullable<MetadataRoute.Sitemap[number]["changeFrequency"]>; priority: number }> = {
@@ -21,11 +21,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const route of routes) {
     urls.add(nlPaths[route]);
     urls.add(enPaths[route]);
+    urls.add(jaPaths[route]);
   }
 
   return [...urls].map((path) => {
     const route =
       (Object.entries(enPaths).find(([, value]) => value === path)?.[0] as AppRoute | undefined) ??
+      (Object.entries(jaPaths).find(([, value]) => value === path)?.[0] as AppRoute | undefined) ??
       (Object.entries(nlPaths).find(([, value]) => value === path)?.[0] as AppRoute | undefined) ??
       "home";
     const meta = routePriority[route];
@@ -34,7 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: new URL(path, siteUrl).toString(),
       lastModified,
       changeFrequency: meta.changeFrequency,
-      priority: path.startsWith("/en") ? meta.priority : meta.priority,
+      priority: meta.priority,
     };
   });
 }

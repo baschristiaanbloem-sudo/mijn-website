@@ -1,5 +1,6 @@
+import { ja } from "@/lib/i18n/ja";
 import type { Locale } from "@/lib/i18n/types";
-import { enPaths, nlPaths } from "@/lib/routes";
+import { nlPaths, pathsForLocale } from "@/lib/routes";
 import { team } from "@/lib/team";
 import {
   openingHours,
@@ -19,14 +20,22 @@ import {
 } from "@/lib/site";
 
 export function getPracticeJsonLd(locale: Locale = "nl") {
-  const isEn = locale === "en";
   const logoUrl = `${siteUrl}/images/logo-bloem-huisartsen.png`;
-  const pageUrl = isEn ? `${siteUrl}${enPaths.home}` : siteUrl;
-  const description = isEn ? practiceDescriptionEn : practiceDescription;
-  const homeTitle = isEn
-    ? "English-speaking GP practice Amstelveen | Bloem Huisartsen"
-    : "Huisarts Amstelveen | Bloem Huisartsen (GP)";
-  const inLanguage = isEn ? "en" : "nl-NL";
+  const localeUrl = `${siteUrl}${pathsForLocale(locale).home}`;
+  const pageUrl = locale === "nl" ? siteUrl : localeUrl;
+  const { title: homeTitle, description, inLanguage } = {
+    nl: {
+      title: "Huisarts Amstelveen | Bloem Huisartsen (GP)",
+      description: practiceDescription,
+      inLanguage: "nl-NL",
+    },
+    en: {
+      title: "English-speaking GP practice Amstelveen | Bloem Huisartsen",
+      description: practiceDescriptionEn,
+      inLanguage: "en",
+    },
+    ja: { ...ja.meta.home, inLanguage: "ja" },
+  }[locale];
   const clinicId = `${siteUrl}/#clinic`;
   const teamUrl = `${siteUrl}${nlPaths.team}`;
 
@@ -117,20 +126,20 @@ export function getPracticeJsonLd(locale: Locale = "nl") {
       clinic,
       {
         "@type": "WebSite",
-        "@id": isEn ? `${siteUrl}/en#website` : `${siteUrl}/#website`,
+        "@id": `${localeUrl}#website`,
         url: pageUrl,
         name: practiceName,
         description,
         publisher: { "@id": clinicId },
-        inLanguage: isEn ? ["en"] : ["nl-NL", "en"],
+        inLanguage: locale === "nl" ? ["nl-NL", "en", "ja"] : [inLanguage],
       },
       {
         "@type": "WebPage",
-        "@id": isEn ? `${siteUrl}/en#webpage` : `${siteUrl}/#webpage`,
+        "@id": `${localeUrl}#webpage`,
         url: pageUrl,
         name: homeTitle,
         description,
-        isPartOf: { "@id": isEn ? `${siteUrl}/en#website` : `${siteUrl}/#website` },
+        isPartOf: { "@id": `${localeUrl}#website` },
         about: { "@id": clinicId },
         primaryImageOfPage: {
           "@type": "ImageObject",
