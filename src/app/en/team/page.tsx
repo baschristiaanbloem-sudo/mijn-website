@@ -6,14 +6,14 @@ import { languageAlternates } from "@/lib/routes";
 
 export const metadata: Metadata = {
   title: "GPs in Amstelveen | Our team | Bloem Huisartsen",
-  description: "Meet the GPs of Bloem Huisartsen Amstelveen: B.C.Bloem and S.J.Bloem.",
+  description: "Meet the team of Bloem Huisartsen Amstelveen: Stef Bloem, Bas Bloem, Kim van Haaren, Sjantal Groos, Astrid Verburg, Inge Poppenk and Abel Visser.",
   alternates: {
     canonical: "/en/team",
     ...languageAlternates("team"),
   },
   openGraph: {
     title: "GPs in Amstelveen | Our team | Bloem Huisartsen",
-    description: "Meet the GPs of Bloem Huisartsen Amstelveen: B.C.Bloem and S.J.Bloem.",
+    description: "Meet the team of Bloem Huisartsen Amstelveen: Stef Bloem, Bas Bloem, Kim van Haaren, Sjantal Groos, Astrid Verburg, Inge Poppenk and Abel Visser.",
     locale: "en_GB",
     url: "/en/team",
   },

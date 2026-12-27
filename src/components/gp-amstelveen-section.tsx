@@ -9,8 +9,7 @@ export function GpAmstelveenSection() {
   return (
     <section id="gp-amstelveen" className="py-16 md:py-20">
       <div className="mx-auto max-w-3xl px-4 md:px-6">
-        <p className="bk-section-label">{page.label}</p>
-        <h1 className="mt-2 font-heading text-2xl font-bold tracking-wide text-foreground md:text-3xl">
+        <h1 className="font-heading text-2xl font-bold tracking-wide text-foreground md:text-3xl">
           {page.title}
         </h1>
         {page.paragraphs.map((paragraph) => (

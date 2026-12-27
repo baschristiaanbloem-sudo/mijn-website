@@ -8,6 +8,7 @@ const routePriority: Record<AppRoute, { changeFrequency: NonNullable<MetadataRou
   team: { changeFrequency: "monthly", priority: 0.8 },
   nieuwInAmstelveen: { changeFrequency: "monthly", priority: 0.8 },
   gpAmstelveen: { changeFrequency: "monthly", priority: 0.9 },
+  usefulLinks: { changeFrequency: "monthly", priority: 0.7 },
   contact: { changeFrequency: "monthly", priority: 0.9 },
   inschrijving: { changeFrequency: "weekly", priority: 0.9 },
 };

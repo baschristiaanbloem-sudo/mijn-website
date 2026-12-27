@@ -7,7 +7,7 @@ import { languageAlternates } from "@/lib/routes";
 export const metadata: Metadata = {
   title: "Huisartsen Amstelveen | Ons team | Bloem Huisartsen",
   description:
-    "Maak kennis met de huisartsen van Bloem Huisartsen Amstelveen: B.C.Bloem en S.J.Bloem.",
+    "Maak kennis met het team van Bloem Huisartsen Amstelveen: Stef Bloem, Bas Bloem, Kim van Haaren, Sjantal Groos, Astrid Verburg, Inge Poppenk en Abel Visser.",
   alternates: {
     canonical: "/team",
     ...languageAlternates("team"),
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Huisartsen Amstelveen | Ons team | Bloem Huisartsen",
     description:
-      "Maak kennis met de huisartsen van Bloem Huisartsen Amstelveen: B.C.Bloem en S.J.Bloem.",
+      "Maak kennis met het team van Bloem Huisartsen Amstelveen: Stef Bloem, Bas Bloem, Kim van Haaren, Sjantal Groos, Astrid Verburg, Inge Poppenk en Abel Visser.",
     url: "/team",
   },
 };

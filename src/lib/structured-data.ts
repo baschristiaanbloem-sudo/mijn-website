@@ -47,7 +47,7 @@ export function getPracticeJsonLd(locale: Locale = "nl") {
     knowsAbout: [...new Set([...practiceSeoKeywords, ...practiceSeoKeywordsEn])],
     url: siteUrl,
     logo: logoUrl,
-    image: [`${siteUrl}/images/hero-praktijk.png`, logoUrl],
+    image: [`${siteUrl}/images/hero-praktijk.jpg`, logoUrl],
     telephone: practicePhoneInternational,
     medicalSpecialty: "PrimaryCare",
     address: {
@@ -101,12 +101,12 @@ export function getPracticeJsonLd(locale: Locale = "nl") {
       },
     ],
     employee: team.map((member) => ({
-      "@type": "Physician",
+      "@type": member.schemaType,
       name: member.name,
-      jobTitle: "Huisarts & praktijkhouder",
-      image: `${siteUrl}${member.image}`,
+      jobTitle: member.jobTitle,
+      ...("image" in member && member.image ? { image: `${siteUrl}${member.image}` } : {}),
       worksFor: { "@id": clinicId },
-      medicalSpecialty: "PrimaryCare",
+      ...(member.schemaType === "Physician" ? { medicalSpecialty: "PrimaryCare" } : {}),
       url: teamUrl,
     })),
   };
@@ -134,7 +134,7 @@ export function getPracticeJsonLd(locale: Locale = "nl") {
         about: { "@id": clinicId },
         primaryImageOfPage: {
           "@type": "ImageObject",
-          url: `${siteUrl}/images/hero-praktijk.png`,
+          url: `${siteUrl}/images/hero-praktijk.jpg`,
         },
         inLanguage,
       },

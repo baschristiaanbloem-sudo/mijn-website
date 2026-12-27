@@ -17,7 +17,7 @@ export function HomePage() {
         <section
           id="top"
           className="relative flex min-h-[80vh] items-center justify-center bg-cover bg-center px-4 py-16 md:py-24"
-          style={{ backgroundImage: "url('/images/hero-praktijk.png')" }}
+          style={{ backgroundImage: "url('/images/hero-praktijk.jpg')" }}
         >
           <div className="absolute inset-0 bg-black/35" aria-hidden="true" />
 
@@ -33,14 +33,14 @@ export function HomePage() {
               <p className="font-heading text-base font-semibold leading-snug text-foreground md:text-lg">
                 {t.home.openToday}
               </p>
-              <p className="mt-2 text-base font-semibold text-primary md:text-lg">
+              <p className="mt-2 text-base font-semibold text-accent-foreground md:text-lg">
                 <a href={paths.inschrijving} className="underline-offset-2 hover:underline">
                   {t.home.openTodayCta}
                 </a>
               </p>
             </div>
 
-            <div className="mt-5 text-center text-sm leading-relaxed text-muted-foreground md:text-base">
+            <div className="mt-5 text-center text-sm leading-relaxed text-balance text-muted-foreground md:text-base">
               {t.home.heroText.map((paragraph, index) => {
                 const isQuestion = paragraph.endsWith("?");
                 const className = [

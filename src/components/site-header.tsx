@@ -6,7 +6,7 @@ import { useLanguage } from "@/components/language-provider";
 import { PracticeLogo } from "@/components/practice-logo";
 import { practicePhone, practicePhoneHref } from "@/lib/site";
 
-const navKeys = ["praktijk", "team", "nieuwInAmstelveen", "contact"] as const;
+const navKeys = ["praktijk", "team", "nieuwInAmstelveen", "usefulLinks", "contact"] as const;
 
 export function SiteHeader() {
   const { t, paths } = useLanguage();
@@ -25,19 +25,19 @@ export function SiteHeader() {
           <PracticeLogo className="h-14 w-auto sm:h-16 md:h-[4.5rem]" priority />
         </a>
 
-        <nav className="hidden items-center gap-6 md:flex" aria-label={t.common.navAria}>
+        <nav className="hidden items-center gap-5 xl:flex" aria-label={t.common.navAria}>
           {navItems.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium uppercase tracking-wide text-muted-foreground transition-colors hover:text-primary"
+              className="whitespace-nowrap text-sm font-medium uppercase tracking-wide text-muted-foreground transition-colors hover:text-primary"
             >
               {t.nav[link.key]}
             </a>
           ))}
         </nav>
 
-        <div className="hidden items-center gap-4 md:flex">
+        <div className="hidden items-center gap-4 xl:flex">
           <a
             href={practicePhoneHref}
             className="flex items-center gap-1.5 text-sm font-medium text-foreground"
@@ -55,7 +55,7 @@ export function SiteHeader() {
           ) : null}
         </div>
 
-        <div className="flex items-center gap-2 md:hidden">
+        <div className="flex items-center gap-2 xl:hidden">
           <LanguageSwitcher />
           <details className="group relative">
           <summary className="flex size-10 cursor-pointer list-none items-center justify-center border border-border text-foreground [&::-webkit-details-marker]:hidden">

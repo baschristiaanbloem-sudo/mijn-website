@@ -12,7 +12,9 @@ export function InschrijvingForm() {
 
   return (
     <div className="mx-auto flex min-h-[50vh] max-w-2xl flex-col items-center justify-center px-4 text-center">
-      <h1 className="bk-section-label">{t.inschrijving.label}</h1>
+      <h1 className="font-heading text-2xl font-bold tracking-wide text-foreground md:text-3xl">
+        {t.inschrijving.label}
+      </h1>
       <p className="mt-4 text-base font-medium leading-relaxed text-foreground md:text-lg">
         {t.inschrijving.ctaText}
       </p>

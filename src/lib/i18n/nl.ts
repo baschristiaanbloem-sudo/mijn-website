@@ -20,7 +20,7 @@ export const nl: Messages = {
     team: {
       title: "Huisartsen Amstelveen | Ons team | Bloem Huisartsen",
       description:
-        "Maak kennis met de huisartsen van Bloem Huisartsen Amstelveen: B.C.Bloem en S.J.Bloem.",
+        "Maak kennis met het team van Bloem Huisartsen Amstelveen: Stef Bloem, Bas Bloem, Kim van Haaren, Sjantal Groos, Astrid Verburg, Inge Poppenk en Abel Visser.",
     },
     nieuwInAmstelveen: {
       title: "Huisarts Amstelveen voor nieuwe inwoners | Bloem Huisartsen",
@@ -31,6 +31,11 @@ export const nl: Messages = {
       title: "Huisarts Amstelveen | Bloem Huisartsen (GP)",
       description:
         "Zoekt u een huisarts in Amstelveen? Bloem Huisartsen neemt de praktijk van dokter Kieviet over. Nieuwe patiënten welkom — schrijf u online in.",
+    },
+    usefulLinks: {
+      title: "Handige links | Bloem Huisartsen Amstelveen",
+      description:
+        "Handige links van Bloem Huisartsen Amstelveen: Thuisarts.nl, Moet ik naar de dokter?, Spoedpost Amstelland, Rij veilig met medicijnen en Apotheek.nl.",
     },
     inschrijving: {
       title: "Huisarts inschrijven Amstelveen | Bloem Huisartsen",
@@ -59,26 +64,42 @@ export const nl: Messages = {
     praktijk: "Praktijk",
     nieuwInAmstelveen: "Nieuw in Amstelveen",
     contact: "Contact",
+    usefulLinks: "Handige links",
+  },
+  usefulLinks: {
+    title: "Handige links",
+    intro: "Betrouwbare websites voor vragen over uw gezondheid, medicijnen en spoedzorg.",
+    thuisarts: "Thuisarts.nl",
+    moetIkNaarDeDokter: "Moet ik naar de dokter?",
+    spoedpost: "Spoedpost Amstelland",
+    rijveiligMetMedicijnen: "Rij veilig met medicijnen",
+    apotheek: "Apotheek.nl",
+    descriptions: {
+      thuisarts: "Informatie van artsen over ziekte en gezondheid.",
+      moetIkNaarDeDokter: "Beantwoord enkele vragen en krijg direct advies over uw klachten.",
+      spoedpost: "Voor spoed buiten openingstijden; bel altijd eerst.",
+      rijveiligMetMedicijnen: "Zoek op of uw medicijn invloed heeft op uw rijvaardigheid.",
+      apotheek: "Begrijpelijke uitleg van apothekers over uw medicijnen.",
+    },
   },
   footer: {
     contact: "Contact",
     quickLinks: "Snel naar",
     emergency: "Spoed",
     emergency112: "Levensbedreigend? Bel 112.",
-    emergencyPost: "Huisartsenpost (avond/weekend/nacht/feestdagen): 020 456 2000",
+    emergencyPost: "Huisartsenpost (avond/weekend/nacht/feestdagen):",
     copyright: "Bloem Huisartsen Amstelveen",
   },
   home: {
     h1: "Huisarts in Amstelveen – Bloem Huisartsen",
     h1Intro:
-      "Welkom bij Bloem Huisartsen Amstelveen, uw huisartsenpraktijk aan de Keizer Karelweg. Bent u op zoek naar een huisarts in Amstelveen? Wij verwelkomen nieuwe patiënten. Inschrijven kan eenvoudig online.",
+      "Welkom bij Bloem Huisartsen Amstelveen, uw huisartsenpraktijk aan de Keizer Karelweg. Nieuwe patiënten zijn van harte welkom.",
     heroWelcome: "Nieuwe patiënten welkom!",
     heroText: [
       "Bent u al patiënt bij dokter Kieviet?",
-      "Dan hoeft u niets te doen. U blijft gewoon patiënt van de praktijk en gaat per 1 januari 2027 automatisch over naar Bloem Huisartsen Amstelveen. In de periode daarvoor zijn wij al regelmatig in de praktijk aanwezig en maken we natuurlijk graag kennis met u.",
+      "Dan hoeft u niets te doen. U blijft patiënt van de praktijk en gaat automatisch mee over.",
       "Wilt u patiënt bij ons worden?",
-      "Van harte welkom! U kunt zich snel en eenvoudig inschrijven.",
-      "Zodra uw inschrijving is verwerkt kunt u direct voor huisartsenzorg terecht bij de huidige praktijk van dokter Kieviet. Per 1 januari 2027 wordt uw inschrijving automatisch voortgezet bij Bloem Huisartsen Amstelveen.",
+      "Schrijf u eenvoudig in via ons online inschrijfformulier. U ontvangt daarna een bevestiging per e-mail.",
     ],
     openToday:
       "Huisartsenpraktijk Kieviet gaat per 1 januari 2027 over naar Bloem Huisartsen Amstelveen.",
@@ -90,11 +111,10 @@ export const nl: Messages = {
     mapAria: "Open {address} in Google Maps",
   },
   praktijk: {
-    label: "Over de praktijk",
-    title: "Huisartsenpraktijk Amstelveen",
+    title: "Huisartsenpraktijk Bloem Huisartsen",
     paragraphs: [
-      "Welkom bij Bloem Huisartsen Amstelveen, uw huisartsenpraktijk aan de Keizer Karelweg. Per 1 januari 2027 gaat dokter Kieviet met pensioen en nemen wij zijn huisartsenpraktijk over. De praktijk gaat verder onder de naam Bloem Huisartsen Amstelveen.",
-      "De afgelopen periode hebben wij al regelmatig als waarnemend huisarts in de praktijk gewerkt. Mogelijk heeft u ons daardoor al eens ontmoet. Vanaf 1 september 2026 zullen wij meerdere dagen per week in de praktijk aanwezig zijn. Zo krijgen we de gelegenheid om alvast kennis te maken met u en vertrouwd te raken met de praktijk.",
+      "Welkom bij Bloem Huisartsen Amstelveen. Per 1 januari 2027 gaat dokter Kieviet met pensioen en nemen wij zijn huisartsenpraktijk over. De praktijk gaat verder onder de naam Bloem Huisartsen Amstelveen.",
+      "De afgelopen periode hebben wij al regelmatig als waarnemend huisarts in de praktijk gewerkt. Zo hebben we alvast kennis kunnen maken met patiënten en zijn we vertrouwd geraakt met de praktijk. Mogelijk heeft u ons daardoor al eens ontmoet.",
       "We kijken ernaar uit om de praktijk voort te zetten en samen met het bestaande team goede, persoonlijke en toegankelijke huisartsenzorg te bieden.",
       "De komende periode gaan we bovendien actief aan de slag met de verdere ontwikkeling van de praktijk. Ons doel is om de kwaliteit, toegankelijkheid en dienstverlening stap voor stap te verbeteren. We hopen dat u deze verbeteringen als patiënt ook daadwerkelijk zult ervaren.",
     ],
@@ -119,34 +139,51 @@ export const nl: Messages = {
     },
   },
   team: {
-    label: "Ons team",
-    title: "Huisartsen in Amstelveen",
+    title: "Ons team",
     intro:
       "Een klein, betrokken team dat de tijd neemt. Bij ons bent u geen nummer, maar een bekend gezicht.",
     portraitAlt: "Portret van {name}, {role}",
     members: {
-      bas: {
-        role: "Huisarts & praktijkhouder",
+      stef: {
+        role: "Huisarts en praktijkhouder",
         description: "",
       },
-      stef: {
-        role: "Huisarts & praktijkhouder",
+      bas: {
+        role: "Huisarts en praktijkhouder",
+        description: "",
+      },
+      kim: {
+        role: "Doktersassistente en praktijkondersteuner ouderen",
+        description: "",
+      },
+      astrid: {
+        role: "Doktersassistente",
+        description: "",
+      },
+      sjantal: {
+        role: "Praktijkondersteuner somatiek",
+        description: "",
+      },
+      inge: {
+        role: "Praktijkmanager",
+        description: "",
+      },
+      abel: {
+        role: "Praktijkondersteuner GGZ",
         description: "",
       },
     },
   },
   contact: {
-    label: "Contact",
-    title: "Contact huisarts Amstelveen",
+    title: "Contact",
     intro:
       "Heeft u een vraag of wilt u een afspraak maken bij onze huisartsenpraktijk in Amstelveen? Hier vindt u openingstijden en contactgegevens.",
     hoursTitle: "Openingstijden",
-    lunchNote: "Bel voor 10:00 uur voor een afspraak op dezelfde dag.",
     addressTitle: "Adres",
     phoneEmailTitle: "Telefoon",
     emergencyTitle: "Spoed buiten openingstijden",
     emergencyText:
-      "Bij levensbedreigende situaties belt u altijd 112. Voor dringende zorg 's avonds en in het weekend belt u de huisartsenpost: 020 456 2000.",
+      "Bij levensbedreigende situaties belt u altijd 112. Voor dringende zorg 's avonds, 's nachts, in het weekend en op feestdagen belt u de huisartsenpost: 020 456 2000.",
     days: {
       monday: "Maandag",
       tuesday: "Dinsdag",
@@ -157,7 +194,6 @@ export const nl: Messages = {
     },
   },
   nieuwInAmstelveen: {
-    label: "Nieuw in Amstelveen",
     title: "Nieuw in Amstelveen? Schrijf u op tijd in bij een huisarts",
     intro: [
       "Bent u onlangs in Amstelveen komen wonen? Schrijf u dan bij voorkeur direct in bij een huisarts, ook als u gezond bent en op dit moment geen zorg nodig heeft.",
@@ -169,7 +205,7 @@ export const nl: Messages = {
         title: "Waarom vooraf inschrijven?",
         paragraphs: [
           "De huisarts is in Nederland meestal uw eerste aanspreekpunt bij gezondheidsklachten. De huisarts geeft medisch advies, schrijft waar nodig medicijnen voor en verwijst u indien nodig naar een specialist of ziekenhuis.",
-          "Als u vooraf bent ingeschreven, zijn uw gegevens al bij de praktijk bekend wanneer u zorg nodig heeft. Indien nodig kunt u dan altijd een consult krijgen bij de huisarts.",
+          "Als u vooraf bent ingeschreven, zijn uw gegevens al bij de praktijk bekend wanneer u zorg nodig heeft. Indien nodig kunt u dan een consult krijgen bij de huisarts.",
         ],
       },
       {
@@ -203,14 +239,14 @@ export const nl: Messages = {
     cta: "Inschrijven bij Bloem Huisartsen",
   },
   inschrijving: {
-    label: "Huisarts inschrijven Amstelveen",
+    label: "Inschrijven",
     ctaText: "Klik op de onderstaande knop en schrijf u direct in bij onze huisartsenpraktijk.",
     redirectNote:
-      "U wordt doorgestuurd naar ons inschrijfformulier. Vult u deze zo volledig mogelijk in. U ontvangt per mail een bevestiging.",
+      "U wordt doorgestuurd naar ons inschrijfformulier. Vul dit formulier zo volledig mogelijk in. U ontvangt per mail een bevestiging.",
     helpTitle: "Lukt het inschrijven niet?",
-    helpText: "Heeft u nog vragen? Stuur dan een mail met uw nummer naar {email}.",
+    helpText: "Heeft u nog vragen? Stuur dan een mail met uw telefoonnummer naar {email}.",
     helpFollowUp: "We nemen dan binnen een week contact met u op!",
     helpEmailNote:
-      "Let op! Het emailadres is alleen bedoeld voor administratieve zaken, voor medisch inhoudelijke problemen neem s.v.p. contact op met de praktijk.",
+      "Let op! Het e-mailadres is alleen bedoeld voor administratieve zaken, voor medisch inhoudelijke problemen neem s.v.p. contact op met de praktijk.",
   },
 };

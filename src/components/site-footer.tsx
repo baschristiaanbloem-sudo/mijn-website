@@ -1,7 +1,15 @@
 "use client";
 
 import { useLanguage } from "@/components/language-provider";
-import { googleMapsUrl, practiceAddress, practicePhone, practicePhoneHref } from "@/lib/site";
+import {
+  googleMapsUrl,
+  outOfHoursPhone,
+  outOfHoursPhoneHref,
+  practiceAddress,
+  practicePhone,
+  practicePhoneHref,
+  usefulLinks,
+} from "@/lib/site";
 
 export function SiteFooter() {
   const { t, paths, locale } = useLanguage();
@@ -14,6 +22,7 @@ export function SiteFooter() {
       ? [{ label: t.gpAmstelveen.label, href: paths.gpAmstelveen }]
       : []),
     { label: t.nav.contact, href: paths.contact },
+    { label: t.common.register, href: paths.inschrijving },
   ];
 
   return (
@@ -56,7 +65,29 @@ export function SiteFooter() {
           <div>
             <p className="font-heading text-base font-semibold uppercase tracking-wide">{t.footer.emergency}</p>
             <p className="mt-4 text-sm text-white/75">{t.footer.emergency112}</p>
-            <p className="mt-2 text-sm text-white/75">{t.footer.emergencyPost}</p>
+            <p className="mt-2 text-sm text-white/75">
+              {t.footer.emergencyPost}{" "}
+              <a href={outOfHoursPhoneHref} className="whitespace-nowrap font-medium text-white hover:underline">
+                {outOfHoursPhone}
+              </a>
+            </p>
+            <p className="mt-6 font-heading text-base font-semibold uppercase tracking-wide">
+              {t.nav.usefulLinks}
+            </p>
+            <ul className="mt-4 flex flex-col gap-3 text-sm text-white/75">
+              {usefulLinks.map((link) => (
+                <li key={link.key}>
+                  <a
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:underline"
+                  >
+                    {t.usefulLinks[link.key]}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
 

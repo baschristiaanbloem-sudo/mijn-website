@@ -36,8 +36,7 @@ export function PraktijkSection() {
     <section id="praktijk" className="py-16 md:py-20">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 md:grid-cols-2 md:px-6">
         <div>
-          <p className="bk-section-label">{t.praktijk.label}</p>
-          <h1 className="mt-2 font-heading text-2xl font-bold uppercase tracking-wide text-foreground md:text-3xl">
+          <h1 className="font-heading text-2xl font-bold tracking-wide text-foreground md:text-3xl">
             {t.praktijk.title}
           </h1>
           {t.praktijk.paragraphs.map((paragraph) => (

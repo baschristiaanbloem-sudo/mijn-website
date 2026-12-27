@@ -19,7 +19,8 @@ export const en: Messages = {
     },
     team: {
       title: "GPs in Amstelveen | Our team | Bloem Huisartsen",
-      description: "Meet the GPs of Bloem Huisartsen Amstelveen: B.C.Bloem and S.J.Bloem.",
+      description:
+        "Meet the team of Bloem Huisartsen Amstelveen: Stef Bloem, Bas Bloem, Kim van Haaren, Sjantal Groos, Astrid Verburg, Inge Poppenk and Abel Visser.",
     },
     nieuwInAmstelveen: {
       title: "New to Amstelveen | Find a GP | Bloem Huisartsen",
@@ -30,6 +31,11 @@ export const en: Messages = {
       title: "GP Amstelveen | Bloem Huisartsen",
       description:
         "Looking for a GP in Amstelveen? Bloem Huisartsen welcomes new patients. Register online with our general practice in Amstelveen.",
+    },
+    usefulLinks: {
+      title: "Useful links | Bloem Huisartsen Amstelveen",
+      description:
+        "Useful links from Bloem Huisartsen Amstelveen: Thuisarts.nl, Should I see a doctor?, the Amstelland out-of-hours GP service, Rij veilig met medicijnen and Apotheek.nl.",
     },
     inschrijving: {
       title: "Register with a GP in Amstelveen | Bloem Huisartsen",
@@ -58,26 +64,42 @@ export const en: Messages = {
     praktijk: "Practice",
     nieuwInAmstelveen: "New to Amstelveen",
     contact: "Contact",
+    usefulLinks: "Useful links",
+  },
+  usefulLinks: {
+    title: "Useful links",
+    intro: "Reliable websites for questions about your health, medicines and urgent care.",
+    thuisarts: "Thuisarts.nl",
+    moetIkNaarDeDokter: "Should I see a doctor?",
+    spoedpost: "Amstelland out-of-hours GP service",
+    rijveiligMetMedicijnen: "Rij veilig met medicijnen",
+    apotheek: "Apotheek.nl",
+    descriptions: {
+      thuisarts: "Information from doctors about health and illness.",
+      moetIkNaarDeDokter: "Answer a few questions and get immediate advice on your symptoms.",
+      spoedpost: "For urgent care outside opening hours; always call first.",
+      rijveiligMetMedicijnen: "Check whether your medicine affects your ability to drive.",
+      apotheek: "Clear explanations from pharmacists about your medicines.",
+    },
   },
   footer: {
     contact: "Contact",
     quickLinks: "Quick links",
     emergency: "Emergency",
     emergency112: "Life-threatening emergency? Call 112.",
-    emergencyPost: "GP out-of-hours service (evenings/weekends/nights/holidays): 020 456 2000",
+    emergencyPost: "GP out-of-hours service (evenings/weekends/nights/holidays):",
     copyright: "Bloem Huisartsen Amstelveen",
   },
   home: {
     h1: "English-speaking GP practice in Amstelveen",
     h1Intro:
-      "Welcome to Bloem Huisartsen Amstelveen, your GP practice on Keizer Karelweg. Looking for a GP in Amstelveen? We welcome new patients. You can register easily online.",
+      "Welcome to Bloem Huisartsen Amstelveen, your GP practice on Keizer Karelweg. New patients are most welcome.",
     heroWelcome: "New patients welcome!",
     heroText: [
       "Are you already a patient of Dr Kieviet?",
-      "Then you do not need to do anything. You remain a patient of the practice and will automatically transfer to Bloem Huisartsen Amstelveen as of 1 January 2027. Until then we will already be present at the practice regularly and we look forward to meeting you.",
+      "Then you do not need to do anything. You remain a patient of the practice and will transfer automatically.",
       "Would you like to become a patient with us?",
-      "You are most welcome! You can register quickly and easily.",
-      "Once your registration has been processed, you can access GP care straight away at Dr Kieviet's current practice. As of 1 January 2027 your registration will automatically continue with Bloem Huisartsen Amstelveen.",
+      "Register easily using our online registration form. You will then receive a confirmation by email.",
     ],
     openToday:
       "Dr Kieviet's practice will transfer to Bloem Huisartsen Amstelveen as of 1 January 2027.",
@@ -89,11 +111,10 @@ export const en: Messages = {
     mapAria: "Open {address} in Google Maps",
   },
   praktijk: {
-    label: "About the practice",
-    title: "GP practice in Amstelveen",
+    title: "GP practice Bloem Huisartsen",
     paragraphs: [
-      "Welcome to Bloem Huisartsen Amstelveen, your GP practice on Keizer Karelweg. As of 1 January 2027, Dr Kieviet will retire and we will take over his GP practice. The practice will continue under the name Bloem Huisartsen Amstelveen.",
-      "In the recent period we have already regularly worked as locum GPs in the practice. You may therefore already have met us. From 1 September 2026 we will be present in the practice several days a week. This gives us the opportunity to get to know you and become familiar with the practice.",
+      "Welcome to Bloem Huisartsen Amstelveen. On 1 January 2027, Dr Kieviet will retire and we will take over his GP practice. The practice will continue under the name Bloem Huisartsen Amstelveen.",
+      "Recently, we have regularly worked as locum GPs in the practice. This has given us the opportunity to get to know patients and become familiar with the practice. You may therefore already have met us.",
       "We look forward to continuing the practice and, together with the existing team, providing good, personal and accessible GP care.",
       "In the coming period we will also actively work on the further development of the practice. Our goal is to improve quality, accessibility and service step by step. We hope that you as a patient will truly experience these improvements.",
     ],
@@ -106,7 +127,7 @@ export const en: Messages = {
       },
       family: {
         title: "Family care",
-        description: "From young to old",
+        description: "For all ages",
       },
       fast: {
         title: "Quick access",
@@ -119,34 +140,51 @@ export const en: Messages = {
     },
   },
   team: {
-    label: "Our team",
-    title: "GPs in Amstelveen",
+    title: "Our team",
     intro:
       "A small, dedicated team that takes its time. With us you are not a number, but a familiar face.",
     portraitAlt: "Portrait of {name}, {role}",
     members: {
-      bas: {
-        role: "GP & practice owner",
+      stef: {
+        role: "GP and practice owner",
         description: "",
       },
-      stef: {
-        role: "GP & practice owner",
+      bas: {
+        role: "GP and practice owner",
+        description: "",
+      },
+      kim: {
+        role: "GP assistant and practice nurse for elderly care",
+        description: "",
+      },
+      astrid: {
+        role: "GP assistant",
+        description: "",
+      },
+      sjantal: {
+        role: "Practice nurse for chronic conditions",
+        description: "",
+      },
+      inge: {
+        role: "Practice manager",
+        description: "",
+      },
+      abel: {
+        role: "Mental health practice nurse",
         description: "",
       },
     },
   },
   contact: {
-    label: "Contact",
-    title: "Contact GP Amstelveen",
+    title: "Contact",
     intro:
       "Do you have a question or would you like to make an appointment at our GP practice in Amstelveen? Here you will find opening hours and contact details.",
     hoursTitle: "Opening hours",
-    lunchNote: "Call before 10:00 for a same-day appointment.",
     addressTitle: "Address",
     phoneEmailTitle: "Phone",
-    emergencyTitle: "Emergency outside opening hours",
+    emergencyTitle: "Urgent care outside opening hours",
     emergencyText:
-      "In life-threatening situations always call 112. For urgent care in the evening or at weekends, call the GP out-of-hours service: 020 456 2000.",
+      "In life-threatening situations always call 112. For urgent care in the evening, at night, at weekends or on public holidays, call the GP out-of-hours service: 020 456 2000.",
     days: {
       monday: "Monday",
       tuesday: "Tuesday",
@@ -157,20 +195,19 @@ export const en: Messages = {
     },
   },
   nieuwInAmstelveen: {
-    label: "New to Amstelveen",
     title: "New to Amstelveen? Register with a GP before you need one",
     intro: [
       "Have you recently moved to Amstelveen? We recommend registering with a GP as soon as possible, even if you are healthy and do not currently need medical care.",
       "**Do not wait until you need an appointment.**",
       "If you only register when you are ill, we may not be able to complete your registration immediately or offer you a GP appointment at short notice.",
-      "The Dutch government therefore recommends registering with a GP. The Municipality of Amstelveen also provides international residents with information on finding a local GP.",
+      "The Dutch government and the Municipality of Amstelveen therefore strongly recommend registering with a GP as soon as you move to the Netherlands.",
     ],
     sections: [
       {
         title: "Why register in advance?",
         paragraphs: [
           "In the Netherlands, your GP (*huisarts*) is usually your first point of contact for medical care. Your GP can provide medical advice, prescribe medication and refer you to a specialist or hospital if necessary.",
-          "If you register in advance, your details will already be known to the practice when you need medical care.",
+          "If you register in advance, your details will already be known to the practice when you need medical care. If necessary, you can then have a consultation with the GP.",
         ],
       },
       {
@@ -200,12 +237,12 @@ export const en: Messages = {
     title: "Looking for a GP in Amstelveen?",
     paragraphs: [
       "Bloem Huisartsen welcomes new patients. Register online with our general practice on Keizer Karelweg in Amstelveen.",
-      "Our practice provides personal and accessible GP care for the whole family. There is currently no waiting list.",
+      "Our practice provides personal and accessible GP care for the whole family.",
     ],
     cta: "Register with Bloem Huisartsen",
   },
   inschrijving: {
-    label: "Register with a GP in Amstelveen",
+    label: "Register",
     ctaText: "Click the button below to register with our GP practice straight away.",
     redirectNote:
       "You will be redirected to our registration form. Please fill it in as completely as possible. You will receive a confirmation by email.",

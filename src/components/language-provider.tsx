@@ -39,6 +39,8 @@ const pageTitles: Record<string, keyof Messages["meta"]> = {
   "/nieuw-in-amstelveen": "nieuwInAmstelveen",
   "/en/new-to-amstelveen": "nieuwInAmstelveen",
   "/en/gp-amstelveen": "gpAmstelveen",
+  "/handige-links": "usefulLinks",
+  "/en/useful-links": "usefulLinks",
   "/inschrijving": "inschrijving",
   "/en/register": "inschrijving",
 };

@@ -12,8 +12,7 @@ export function TeamSection() {
     <section id="team" className="bg-secondary py-16 md:py-20">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="bk-section-label">{t.team.label}</p>
-          <h1 className="mt-2 font-heading text-2xl font-bold uppercase tracking-wide text-foreground md:text-3xl">
+          <h1 className="font-heading text-2xl font-bold tracking-wide text-foreground md:text-3xl">
             {t.team.title}
           </h1>
           <p className="mt-4 text-lg leading-relaxed text-pretty text-muted-foreground">{t.team.intro}</p>
@@ -23,15 +22,17 @@ export function TeamSection() {
             const role = t.team.members[member.key].role;
             return (
               <article key={member.name} className="bk-card flex flex-col overflow-hidden">
-                <div className="aspect-[3/4] w-full shrink-0 overflow-hidden">
-                  <Image
-                    src={member.image}
-                    alt={replaceParams(t.team.portraitAlt, { name: member.name, role })}
-                    width={600}
-                    height={800}
-                    className="h-full w-full object-cover object-[center_20%] grayscale"
-                  />
-                </div>
+                {"image" in member && member.image ? (
+                  <div className="aspect-[3/4] w-full shrink-0 overflow-hidden">
+                    <Image
+                      src={member.image}
+                      alt={replaceParams(t.team.portraitAlt, { name: member.name, role })}
+                      width={600}
+                      height={800}
+                      className="h-full w-full object-cover object-[center_20%]"
+                    />
+                  </div>
+                ) : null}
                 <div className="flex flex-1 flex-col p-6">
                   <h2 className="font-heading text-xl font-medium text-foreground">{member.name}</h2>
                   <p className="mt-0.5 text-sm font-medium text-primary">{role}</p>

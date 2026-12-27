@@ -6,6 +6,7 @@ export type AppRoute =
   | "team"
   | "nieuwInAmstelveen"
   | "gpAmstelveen"
+  | "usefulLinks"
   | "contact"
   | "inschrijving";
 
@@ -16,6 +17,7 @@ export const nlPaths: Record<AppRoute, string> = {
   nieuwInAmstelveen: "/nieuw-in-amstelveen",
   /** EN-only landing; NL counterpart is the home page (avoids hreflang collision). */
   gpAmstelveen: "/",
+  usefulLinks: "/handige-links",
   contact: "/contact",
   inschrijving: "/inschrijving",
 };
@@ -26,6 +28,7 @@ export const enPaths: Record<AppRoute, string> = {
   team: "/en/team",
   nieuwInAmstelveen: "/en/new-to-amstelveen",
   gpAmstelveen: "/en/gp-amstelveen",
+  usefulLinks: "/en/useful-links",
   contact: "/en/contact",
   inschrijving: "/en/register",
 };

@@ -3,8 +3,8 @@
 :root {
   --background: #ffffff;
   --foreground: #1f1f1f;
-  --primary: #6b8567;
-  --primary-dark: #5a7356;
+  --primary: #5a7356;
+  --primary-dark: #4a5f47;
   --primary-foreground: #ffffff;
   --secondary: #f4f5f4;
   --accent: #eef1ee;
@@ -14,7 +14,7 @@
   --card: #ffffff;
   --border: #dfe3de;
   --input: #dfe3de;
-  --ring: #6b8567;
+  --ring: #5a7356;
   --footer: #2f3030;
 }
 

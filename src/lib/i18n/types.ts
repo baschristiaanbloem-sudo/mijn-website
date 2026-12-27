@@ -2,7 +2,7 @@ export type Locale = "nl" | "en";
 
 export type ValueKey = "attention" | "family" | "fast" | "accessible";
 
-export type TeamKey = "bas" | "stef";
+export type TeamKey = "stef" | "bas" | "kim" | "astrid" | "sjantal" | "inge" | "abel";
 
 export type Messages = {
   meta: {
@@ -12,6 +12,7 @@ export type Messages = {
     team: { title: string; description: string };
     nieuwInAmstelveen: { title: string; description: string };
     gpAmstelveen: { title: string; description: string };
+    usefulLinks: { title: string; description: string };
     inschrijving: { title: string; description: string };
   };
   common: {
@@ -35,6 +36,23 @@ export type Messages = {
     praktijk: string;
     nieuwInAmstelveen: string;
     contact: string;
+    usefulLinks: string;
+  };
+  usefulLinks: {
+    title: string;
+    intro: string;
+    thuisarts: string;
+    moetIkNaarDeDokter: string;
+    spoedpost: string;
+    rijveiligMetMedicijnen: string;
+    apotheek: string;
+    descriptions: {
+      thuisarts: string;
+      moetIkNaarDeDokter: string;
+      spoedpost: string;
+      rijveiligMetMedicijnen: string;
+      apotheek: string;
+    };
   };
   footer: {
     contact: string;
@@ -58,25 +76,21 @@ export type Messages = {
     mapAria: string;
   };
   praktijk: {
-    label: string;
     title: string;
     paragraphs: string[];
     closing: string;
     values: Record<ValueKey, { title: string; description: string }>;
   };
   team: {
-    label: string;
     title: string;
     intro: string;
     portraitAlt: string;
     members: Record<TeamKey, { role: string; description: string }>;
   };
   contact: {
-    label: string;
     title: string;
     intro: string;
     hoursTitle: string;
-    lunchNote: string;
     addressTitle: string;
     phoneEmailTitle: string;
     emergencyTitle: string;
@@ -91,7 +105,6 @@ export type Messages = {
     };
   };
   nieuwInAmstelveen: {
-    label: string;
     title: string;
     intro: string[];
     sections: { title: string; paragraphs: string[] }[];

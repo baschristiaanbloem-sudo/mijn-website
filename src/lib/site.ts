@@ -6,11 +6,13 @@ export const practiceStreetAddress = "Keizer Karelweg 94C";
 export const practiceLocality = "Amstelveen";
 export const practicePostalCode = "1185 HX";
 export const practiceCountry = "NL";
-export const practiceLatitude = 52.3028;
-export const practiceLongitude = 4.8475;
+export const practiceLatitude = 52.297006;
+export const practiceLongitude = 4.851108;
 
 export const practicePhone = "020-6412640";
 export const practicePhoneHref = "tel:0206412640";
+export const outOfHoursPhone = "020 456 2000";
+export const outOfHoursPhoneHref = "tel:0204562000";
 /** E.164 format for schema.org / Google */
 export const practicePhoneInternational = "+31206412640";
 export const practiceEmail = "info@bloemhuisartsen.nl";
@@ -22,6 +24,20 @@ export const googleMapsUrl =
   "https://www.google.com/maps/search/?api=1&query=Keizer+Karelweg+94C,+1185+HX+Amstelveen,+Netherlands";
 export const googleMapsEmbedUrl =
   "https://www.google.com/maps?q=Keizer+Karelweg+94C,+1185+HX+Amstelveen,+Netherlands&output=embed";
+
+export const usefulLinks = [
+  { key: "thuisarts" as const, href: "https://www.thuisarts.nl" },
+  { key: "moetIkNaarDeDokter" as const, href: "https://www.moetiknaardedokter.nl" },
+  {
+    key: "spoedpost" as const,
+    href: "https://huisartsenpost-amstelland.nl/spoedpost-amstelland/",
+  },
+  {
+    key: "rijveiligMetMedicijnen" as const,
+    href: "https://www.rijveiligmetmedicijnen.nl",
+  },
+  { key: "apotheek" as const, href: "https://www.apotheek.nl" },
+] as const;
 
 export const practiceDescription =
   "Zoekt u een huisarts in Amstelveen? Bloem Huisartsen neemt de praktijk van dokter Kieviet over. Nieuwe patiënten welkom — schrijf u online in.";

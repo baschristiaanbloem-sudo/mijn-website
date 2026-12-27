@@ -1,7 +1,9 @@
 "use client";
 
 import { useLanguage } from "@/components/language-provider";
+import { replaceParams } from "@/lib/i18n";
 import {
+  googleMapsEmbedUrl,
   googleMapsUrl,
   hourRows,
   practiceAddress,
@@ -16,28 +18,46 @@ export function ContactSection() {
     <section id="contact" className="py-16 md:py-20">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="bk-section-label">{t.contact.label}</p>
-          <h1 className="mt-2 font-heading text-2xl font-bold uppercase tracking-wide text-foreground md:text-3xl">
+          <h1 className="font-heading text-2xl font-bold tracking-wide text-foreground md:text-3xl">
             {t.contact.title}
           </h1>
           <p className="mt-4 text-lg leading-relaxed text-pretty text-muted-foreground">{t.contact.intro}</p>
         </div>
 
         <div className="mt-12 grid gap-8 lg:grid-cols-2">
-          <div className="bk-card p-7 md:p-8">
-            <h2 className="font-heading text-xl font-bold uppercase tracking-wide text-foreground md:text-2xl">
-              {t.contact.hoursTitle}
-            </h2>
-            <ul className="mt-6 divide-y divide-border">
-              {hourRows.map((item) => (
-                <li key={item.key} className="flex items-center justify-between py-3">
-                  <span className="font-medium text-foreground">{t.contact.days[item.key]}</span>
-                  <span className={item.muted ? "text-muted-foreground" : "text-foreground"}>
-                    {item.muted ? t.common.closed : item.hours}
-                  </span>
-                </li>
-              ))}
-            </ul>
+          <div className="contents lg:flex lg:flex-col lg:gap-5">
+            <div className="bk-card p-7 md:p-8">
+              <h2 className="font-heading text-xl font-bold tracking-wide text-foreground md:text-2xl">
+                {t.contact.hoursTitle}
+              </h2>
+              <ul className="mt-6 divide-y divide-border">
+                {hourRows.map((item) => (
+                  <li key={item.key} className="flex items-center justify-between py-3">
+                    <span className="font-medium text-foreground">{t.contact.days[item.key]}</span>
+                    <span className={item.muted ? "text-muted-foreground" : "text-foreground"}>
+                      {item.muted ? t.common.closed : item.hours}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <a
+              href={googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bk-card relative order-last block min-h-64 overflow-hidden transition-shadow hover:shadow-md lg:order-none lg:min-h-48 lg:flex-1"
+              aria-label={replaceParams(t.home.mapAria, { address: practiceAddress })}
+            >
+              <iframe
+                title={t.home.mapTitle}
+                src={googleMapsEmbedUrl}
+                className="pointer-events-none absolute inset-0 h-full w-full border-0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                tabIndex={-1}
+              />
+            </a>
           </div>
 
           <div className="flex flex-col gap-5">
