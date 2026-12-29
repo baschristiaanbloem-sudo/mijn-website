@@ -16,28 +16,24 @@ export const team = [
   {
     key: "kim" as const,
     name: "Kim van Haaren",
-    image: "/images/kim-van-haaren.webp",
     schemaType: "Person" as const,
     jobTitle: "Doktersassistente en praktijkondersteuner ouderen",
   },
   {
     key: "sjantal" as const,
     name: "Sjantal Groos",
-    image: "/images/sjantal-groos.webp",
     schemaType: "Person" as const,
     jobTitle: "Praktijkondersteuner somatiek",
   },
   {
     key: "astrid" as const,
     name: "Astrid Verburg",
-    image: "/images/astrid-verburg.webp",
     schemaType: "Person" as const,
     jobTitle: "Doktersassistente",
   },
   {
     key: "inge" as const,
     name: "Inge Poppenk",
-    image: "/images/inge-poppenk.webp",
     schemaType: "Person" as const,
     jobTitle: "Praktijkmanager",
   },
