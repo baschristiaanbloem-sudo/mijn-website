@@ -124,9 +124,5 @@ export type Messages = {
     label: string;
     ctaText: string;
     redirectNote: string;
-    helpTitle: string;
-    helpText: string;
-    helpFollowUp: string;
-    helpEmailNote: string;
   };
 };

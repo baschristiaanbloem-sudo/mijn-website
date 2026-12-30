@@ -247,10 +247,5 @@ export const en: Messages = {
     ctaText: "Click the button below to register with our GP practice straight away.",
     redirectNote:
       "You will be redirected to our registration form. Please fill it in as completely as possible. You will receive a confirmation by email.",
-    helpTitle: "Having trouble registering?",
-    helpText: "Do you still have questions? Please email your phone number to {email}.",
-    helpFollowUp: "We will contact you within a week!",
-    helpEmailNote:
-      "Please note! This email address is for administrative matters only. For medical issues, please contact the practice.",
   },
 };
